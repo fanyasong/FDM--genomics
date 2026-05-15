@@ -1,0 +1,26 @@
+{
+  "model": "hyenadna",
+  "task": "cpg_methylation",
+  "mean_macro_auc": 0.36378596806378327,
+  "std_macro_auc": 0.0,
+  "mean_macro_ap": 0.7844337494666783,
+  "std_macro_ap": 0.0,
+  "n_seeds": 1,
+  "per_seed": [
+    {
+      "macro_auc": 0.36378596806378327,
+      "macro_ap": 0.7844337494666783,
+      "n_eval_classes": 7,
+      "best_valid_macro_auc": 0.3092419930028315,
+      "seed": 42
+    }
+  ],
+  "window_bp": 512,
+  "bin_size": 8,
+  "caps": {
+    "train": 200,
+    "valid": 100,
+    "test": 200
+  },
+  "elapsed_s": 3.9
+}

@@ -1,0 +1,15 @@
+{
+  "n_case": 30,
+  "n_ctrl": 30,
+  "case_mean_signed": -0.03189527988433838,
+  "ctrl_mean_signed": 0.003057568271954854,
+  "case_mean_abs": 0.06383392810821534,
+  "ctrl_mean_abs": 0.04961696167786916,
+  "d_signed": -0.48776092324383896,
+  "d_abs": 0.29740594876498627,
+  "p_less_signed": 0.05599343604134488,
+  "p_less_abs": 0.8023664943334416,
+  "p_greater_abs": 0.20176876957704293,
+  "p_two_signed": 0.11198687208268976,
+  "dbd_strict": "KLF4 415-520 (94aa), UniProt O43474, all 3 ZF cores"
+}

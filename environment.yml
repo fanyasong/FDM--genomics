@@ -1,0 +1,17 @@
+name: fdm_v5
+channels: [pytorch, nvidia, conda-forge]
+dependencies:
+  - python=3.12
+  - numpy=1.26
+  - scipy=1.13
+  - pandas=2.2
+  - scikit-learn=1.5
+  - matplotlib=3.10
+  - pip:
+    - torch==2.4.0
+    - gemmi==0.6.5
+    - freesasa==2.2.1
+    - pyfaidx==0.7.2
+    - pysam==0.22.1
+    - pyBigWig==0.3.22
+    - biopython==1.83

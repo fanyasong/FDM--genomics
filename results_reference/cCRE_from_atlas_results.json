@@ -1,0 +1,10 @@
+{
+  "chr10_to_chr1_AUC": 0.6970861370684742,
+  "chr10_to_chr1_AP": 0.573072424514534,
+  "chr1_to_chr10_AUC": 0.6954796569966153,
+  "chr1_to_chr10_AP": 0.5572251153174421,
+  "chr10_cv_AUC_mean": 0.696018191576546,
+  "chr10_cv_AUC_std": 0.0021345217604758424,
+  "features": "16-dim scalar (4 signals \u00d7 4 layers from atlas)",
+  "note": "Faster sanity check; paper Fig used 1920d hidden states for higher AUC"
+}

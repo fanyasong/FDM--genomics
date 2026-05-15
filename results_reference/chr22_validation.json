@@ -1,0 +1,7 @@
+{
+  "chr22_5fold_mean": 0.7862036463070639,
+  "chr22_5fold_std": 0.0023985000118544758,
+  "chr10_OOD_paper": 0.7566,
+  "chr10_to_chr1_strict": 0.7522,
+  "note": "chr22 is V5-Large training chrom; AUC may be inflated. Compare to chr10 OOD."
+}

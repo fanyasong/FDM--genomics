@@ -1,0 +1,39 @@
+{
+  "ckpt": "/root/autodl-fs/FDM-v2/checkpoints/v5_large_v4r_step100k_FINAL.pt",
+  "method": "V5 12-layer hidden state norm (day 1-7 signature, clinvar_hidden.py)",
+  "window": 512,
+  "n_layers": 12,
+  "n_variants": 3000,
+  "n_pathogenic": 253,
+  "n_benign": 2747,
+  "auc_total_12layer_norm": 0.5006424543627184,
+  "auc_per_layer": [
+    0.5043389051081237,
+    0.5370486812059436,
+    0.5003575585870896,
+    0.5092727819496943,
+    0.5187160697044998,
+    0.5011345470660771,
+    0.5030554352502407,
+    0.5219736658460326,
+    0.5214902063479959,
+    0.5255492517169287,
+    0.5100137987398398,
+    0.5454761284678507
+  ],
+  "ppv_at_sensitivity": {
+    "sens_95": 0.08441775108441775,
+    "sens_90": 0.08441775108441775,
+    "sens_80": 0.08886971527178603,
+    "sens_70": 0.08886971527178603,
+    "sens_50": 0.09256661991584852
+  },
+  "auc_by_category": {
+    "intron": {
+      "auc": 0.5165596294912621,
+      "n_path": 123,
+      "n_benign": 2742
+    }
+  },
+  "spliceai_clinical_ppv": 0.86
+}

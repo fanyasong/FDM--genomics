@@ -1,0 +1,28 @@
+{
+  "Comp_0_top9pct": {
+    "frac_target": 0.09,
+    "v311_th_L11": 200.7764990234375,
+    "v5_th_L11": 55.42935424804688,
+    "n_v311_pos": 59972,
+    "n_v5_pos": 59972,
+    "n_overlap": 2771,
+    "expected_random": 5397.468300025362,
+    "fold_random": 0.5133888419478035,
+    "p_hyper": 1.0
+  },
+  "Comp_1_top1.5pct": {
+    "frac_target": 0.015,
+    "v311_th_L11": 204.90058349609376,
+    "v5_th_L11": 58.001467056274414,
+    "n_v311_pos": 9996,
+    "n_v5_pos": 9996,
+    "n_overlap": 6,
+    "expected_random": 149.9496756243275,
+    "fold_random": 0.04001342433732196,
+    "p_hyper": 1.0
+  },
+  "correlation": {
+    "pearson_r": 0.48532237950968604,
+    "spearman_r": 0.37857793621658553
+  }
+}

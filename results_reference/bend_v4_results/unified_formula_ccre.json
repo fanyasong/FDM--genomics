@@ -1,0 +1,18 @@
+{
+  "task": "cCRE_chromatin_accessibility_chr10",
+  "best_single": {
+    "name": "hidden_norm_L1",
+    "auc": 0.5225705290126138
+  },
+  "unified_4scalar": {
+    "params": [
+      0,
+      0
+    ],
+    "auc": 0.5246342993607492
+  },
+  "concat_16feat": 0.5032402728454242,
+  "retention_pct": 104.25125485175477,
+  "n_pos": 5000,
+  "n_neg": 5000
+}

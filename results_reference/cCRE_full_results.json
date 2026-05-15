@@ -1,0 +1,7 @@
+{
+  "strict_chr10_to_chr1": 0.7521655252823909,
+  "strict_chr1_to_chr10": 0.7555769196321467,
+  "chr10_5fold_mean": 0.7566079674947052,
+  "chr10_5fold_std": 0.0016812803263589837,
+  "paper_expected_5fold": 0.7574
+}

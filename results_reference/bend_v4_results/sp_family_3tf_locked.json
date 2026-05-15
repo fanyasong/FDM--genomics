@@ -1,0 +1,14 @@
+{
+  "tfs": {},
+  "stouffer_3tf": {
+    "Z": NaN,
+    "p_meta": NaN
+  },
+  "cochran_Q": {
+    "Q": 0.0,
+    "p_Q": NaN,
+    "df": -1,
+    "I2_pct": 0
+  },
+  "pooled_d_signed": NaN
+}

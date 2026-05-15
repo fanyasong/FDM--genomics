@@ -1,0 +1,488 @@
+{
+  "hyenadna_cpg_methylation": {
+    "model": "hyenadna",
+    "task": "cpg_methylation",
+    "mean_macro_auc": 0.8676704810278058,
+    "std_macro_auc": 0.0021018052638170333,
+    "mean_macro_ap": 0.9671204330961253,
+    "std_macro_ap": 0.000550277899549306,
+    "n_seeds": 5,
+    "per_seed": [
+      {
+        "macro_auc": 0.8707493759823619,
+        "macro_ap": 0.9679043794137164,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.8717707929405419,
+        "seed": 42
+      },
+      {
+        "macro_auc": 0.8662079354590203,
+        "macro_ap": 0.9666874578916799,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.8690023280591909,
+        "seed": 123
+      },
+      {
+        "macro_auc": 0.8650424517386546,
+        "macro_ap": 0.966455319196885,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.8678860220224226,
+        "seed": 456
+      },
+      {
+        "macro_auc": 0.869411433746613,
+        "macro_ap": 0.9676093705262586,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.871468990624566,
+        "seed": 789
+      },
+      {
+        "macro_auc": 0.8669412082123787,
+        "macro_ap": 0.9669456384520864,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.8704796446191737,
+        "seed": 2024
+      }
+    ],
+    "window_bp": 512,
+    "bin_size": 8,
+    "caps": {
+      "train": 100000,
+      "valid": 30000,
+      "test": 100000
+    },
+    "elapsed_s": 1866.1
+  },
+  "fdm_cpg_methylation": {
+    "model": "fdm",
+    "task": "cpg_methylation",
+    "mean_macro_auc": 0.8744388967482198,
+    "std_macro_auc": 0.00121502397866043,
+    "mean_macro_ap": 0.9682891245888042,
+    "std_macro_ap": 0.00044441559404700113,
+    "n_seeds": 5,
+    "per_seed": [
+      {
+        "macro_auc": 0.8756199135788159,
+        "macro_ap": 0.9684749623283151,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.8753304315933079,
+        "seed": 42
+      },
+      {
+        "macro_auc": 0.8730979873987287,
+        "macro_ap": 0.967614315532639,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.8749260907233735,
+        "seed": 123
+      },
+      {
+        "macro_auc": 0.8759338064443308,
+        "macro_ap": 0.9688930522398839,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.8749130161555823,
+        "seed": 456
+      },
+      {
+        "macro_auc": 0.8745003213783077,
+        "macro_ap": 0.9684829302116583,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.8750932427374989,
+        "seed": 789
+      },
+      {
+        "macro_auc": 0.8730424549409156,
+        "macro_ap": 0.9679803626315245,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.8729333006973568,
+        "seed": 2024
+      }
+    ],
+    "window_bp": 512,
+    "bin_size": 8,
+    "caps": {
+      "train": 100000,
+      "valid": 30000,
+      "test": 100000
+    },
+    "elapsed_s": 3995.4
+  },
+  "nt500m_cpg_methylation": {
+    "model": "nt500m",
+    "task": "cpg_methylation",
+    "mean_macro_auc": 0.8959433713098139,
+    "std_macro_auc": 0.000596049949503499,
+    "mean_macro_ap": 0.973768173757796,
+    "std_macro_ap": 8.622648358867534e-05,
+    "n_seeds": 5,
+    "per_seed": [
+      {
+        "macro_auc": 0.8963983608844062,
+        "macro_ap": 0.9737235692493803,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.8965737949723641,
+        "seed": 42
+      },
+      {
+        "macro_auc": 0.8963697673309614,
+        "macro_ap": 0.9737227753720157,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.897494407439566,
+        "seed": 123
+      },
+      {
+        "macro_auc": 0.8952245984632075,
+        "macro_ap": 0.9736967108957354,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.896677847831592,
+        "seed": 456
+      },
+      {
+        "macro_auc": 0.8952072012954074,
+        "macro_ap": 0.973762356301198,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.8962179735794563,
+        "seed": 789
+      },
+      {
+        "macro_auc": 0.896516928575087,
+        "macro_ap": 0.9739354569706499,
+        "n_eval_classes": 7,
+        "best_valid_macro_auc": 0.8966356116632335,
+        "seed": 2024
+      }
+    ],
+    "window_bp": 512,
+    "bin_size": 8,
+    "caps": {
+      "train": 100000,
+      "valid": 30000,
+      "test": 100000
+    },
+    "elapsed_s": 1537.4
+  },
+  "hyenadna_histone_modification": {
+    "model": "hyenadna",
+    "task": "histone_modification",
+    "mean_macro_auc": 0.5447756961024657,
+    "std_macro_auc": 0.0010297584278344562,
+    "mean_macro_ap": 0.11117461084671935,
+    "std_macro_ap": 0.00026764041550081635,
+    "n_seeds": 5,
+    "per_seed": [
+      {
+        "macro_auc": 0.5458420080731555,
+        "macro_ap": 0.11110121641476342,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5708531816138103,
+        "seed": 42
+      },
+      {
+        "macro_auc": 0.5454130757214899,
+        "macro_ap": 0.11137213675437534,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5688551908429934,
+        "seed": 123
+      },
+      {
+        "macro_auc": 0.5449466585630017,
+        "macro_ap": 0.11100303076556328,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5716618234378386,
+        "seed": 456
+      },
+      {
+        "macro_auc": 0.5448314315209779,
+        "macro_ap": 0.11157462514657752,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.569921277337579,
+        "seed": 789
+      },
+      {
+        "macro_auc": 0.5428453066337037,
+        "macro_ap": 0.11082204515231724,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5705353765062292,
+        "seed": 2024
+      }
+    ],
+    "window_bp": 512,
+    "bin_size": 8,
+    "caps": {
+      "train": 100000,
+      "valid": 30000,
+      "test": 100000
+    },
+    "elapsed_s": 1074.0
+  },
+  "fdm_histone_modification": {
+    "model": "fdm",
+    "task": "histone_modification",
+    "mean_macro_auc": 0.5469127059164859,
+    "std_macro_auc": 0.0018258035868144124,
+    "mean_macro_ap": 0.11213912166368967,
+    "std_macro_ap": 0.0004675172828055678,
+    "n_seeds": 5,
+    "per_seed": [
+      {
+        "macro_auc": 0.5447224881942899,
+        "macro_ap": 0.1115300634781547,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.571873881454636,
+        "seed": 42
+      },
+      {
+        "macro_auc": 0.5452870410704672,
+        "macro_ap": 0.11193831017054855,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5719021801118156,
+        "seed": 123
+      },
+      {
+        "macro_auc": 0.5464780096822963,
+        "macro_ap": 0.11198582462265577,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5711285447248708,
+        "seed": 456
+      },
+      {
+        "macro_auc": 0.5490893905128684,
+        "macro_ap": 0.11293234573951147,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5693049805077448,
+        "seed": 789
+      },
+      {
+        "macro_auc": 0.548986600122508,
+        "macro_ap": 0.1123090643075778,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5692639681391225,
+        "seed": 2024
+      }
+    ],
+    "window_bp": 512,
+    "bin_size": 8,
+    "caps": {
+      "train": 100000,
+      "valid": 30000,
+      "test": 100000
+    },
+    "elapsed_s": 2977.1
+  },
+  "nt500m_histone_modification": {
+    "model": "nt500m",
+    "task": "histone_modification",
+    "mean_macro_auc": 0.5449628307389887,
+    "std_macro_auc": 0.000810697692545187,
+    "mean_macro_ap": 0.11142661437748118,
+    "std_macro_ap": 0.00046724461351130433,
+    "n_seeds": 5,
+    "per_seed": [
+      {
+        "macro_auc": 0.545362463815646,
+        "macro_ap": 0.11152449827671834,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5685448880092647,
+        "seed": 42
+      },
+      {
+        "macro_auc": 0.5444508106735788,
+        "macro_ap": 0.11055973752213924,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5702864479056204,
+        "seed": 123
+      },
+      {
+        "macro_auc": 0.5452465485401752,
+        "macro_ap": 0.11194390212845955,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5673444995184551,
+        "seed": 456
+      },
+      {
+        "macro_auc": 0.546053836418036,
+        "macro_ap": 0.11167750003919899,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5669563847879874,
+        "seed": 789
+      },
+      {
+        "macro_auc": 0.5437004942475071,
+        "macro_ap": 0.11142743392088988,
+        "n_eval_classes": 18,
+        "best_valid_macro_auc": 0.5679545830723147,
+        "seed": 2024
+      }
+    ],
+    "window_bp": 512,
+    "bin_size": 8,
+    "caps": {
+      "train": 100000,
+      "valid": 30000,
+      "test": 100000
+    },
+    "elapsed_s": 1391.7
+  },
+  "hyenadna_chromatin_accessibility": {
+    "model": "hyenadna",
+    "task": "chromatin_accessibility",
+    "mean_macro_auc": 0.6938665569645694,
+    "std_macro_auc": 0.0019820067423404627,
+    "mean_macro_ap": 0.24704195550534463,
+    "std_macro_ap": 0.0025300007032755378,
+    "n_seeds": 5,
+    "per_seed": [
+      {
+        "macro_auc": 0.696700717510774,
+        "macro_ap": 0.25111121411500664,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.6851533315304942,
+        "seed": 42
+      },
+      {
+        "macro_auc": 0.6929383299708538,
+        "macro_ap": 0.2455068418204386,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.6813679041672258,
+        "seed": 123
+      },
+      {
+        "macro_auc": 0.6922088639537789,
+        "macro_ap": 0.24375958707711917,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.6818755555741567,
+        "seed": 456
+      },
+      {
+        "macro_auc": 0.6957385484739814,
+        "macro_ap": 0.2484248329461262,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.682886409376071,
+        "seed": 789
+      },
+      {
+        "macro_auc": 0.691746324913459,
+        "macro_ap": 0.24640730156803264,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.6830389466427712,
+        "seed": 2024
+      }
+    ],
+    "window_bp": 512,
+    "bin_size": 8,
+    "caps": {
+      "train": 100000,
+      "valid": 30000,
+      "test": 100000
+    },
+    "elapsed_s": 1132.0
+  },
+  "fdm_chromatin_accessibility": {
+    "model": "fdm",
+    "task": "chromatin_accessibility",
+    "mean_macro_auc": 0.698623933938977,
+    "std_macro_auc": 0.0009883137071550108,
+    "mean_macro_ap": 0.25357084919350836,
+    "std_macro_ap": 0.0015077776898090106,
+    "n_seeds": 5,
+    "per_seed": [
+      {
+        "macro_auc": 0.6972214187635394,
+        "macro_ap": 0.25161991437389564,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.691054724325441,
+        "seed": 42
+      },
+      {
+        "macro_auc": 0.7001498137134113,
+        "macro_ap": 0.2543465094308787,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.6916934777045745,
+        "seed": 123
+      },
+      {
+        "macro_auc": 0.6988761279654301,
+        "macro_ap": 0.25584926313782785,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.6912925339809256,
+        "seed": 456
+      },
+      {
+        "macro_auc": 0.69891277714347,
+        "macro_ap": 0.25378070712145934,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.6908431107037769,
+        "seed": 789
+      },
+      {
+        "macro_auc": 0.6979595321090342,
+        "macro_ap": 0.2522578519034804,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.689981892577641,
+        "seed": 2024
+      }
+    ],
+    "window_bp": 512,
+    "bin_size": 8,
+    "caps": {
+      "train": 100000,
+      "valid": 30000,
+      "test": 100000
+    },
+    "elapsed_s": 3343.5
+  },
+  "nt500m_chromatin_accessibility": {
+    "model": "nt500m",
+    "task": "chromatin_accessibility",
+    "mean_macro_auc": 0.7352944535913986,
+    "std_macro_auc": 0.0009433622373186029,
+    "mean_macro_ap": 0.2888166211137377,
+    "std_macro_ap": 0.0012676691692080782,
+    "n_seeds": 5,
+    "per_seed": [
+      {
+        "macro_auc": 0.7366860482829044,
+        "macro_ap": 0.28876678353285484,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.7284910310903036,
+        "seed": 42
+      },
+      {
+        "macro_auc": 0.7356532651258517,
+        "macro_ap": 0.2905580554382335,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.7279966066504858,
+        "seed": 123
+      },
+      {
+        "macro_auc": 0.7354410622418226,
+        "macro_ap": 0.28949683437486845,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.7271719659482166,
+        "seed": 456
+      },
+      {
+        "macro_auc": 0.7338151198000925,
+        "macro_ap": 0.28670216431101114,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.726368475430531,
+        "seed": 789
+      },
+      {
+        "macro_auc": 0.7348767725063219,
+        "macro_ap": 0.2885592679117207,
+        "n_eval_classes": 125,
+        "best_valid_macro_auc": 0.7269809877111663,
+        "seed": 2024
+      }
+    ],
+    "window_bp": 512,
+    "bin_size": 8,
+    "caps": {
+      "train": 100000,
+      "valid": 30000,
+      "test": 100000
+    },
+    "elapsed_s": 1779.1
+  }
+}

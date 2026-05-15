@@ -1,0 +1,53 @@
+{
+  "chr22": {
+    "n_test": 10660,
+    "best_single": {
+      "name": "W_p_L0",
+      "auc": 0.5486485840976175
+    },
+    "unified_4scalar": {
+      "params": [
+        0.05,
+        0.1
+      ],
+      "auc": 0.5548558637164542
+    },
+    "concat_12feat": 0.5720014316210354,
+    "concat_16feat": 0.5782162999608446,
+    "retention_pct": 95.9599139204529
+  },
+  "chr10": {
+    "n_test": 14522,
+    "best_single": {
+      "name": "surprise_L3",
+      "auc": 0.5722357582492205
+    },
+    "unified_4scalar": {
+      "params": [
+        0.05,
+        0.5
+      ],
+      "auc": 0.5694060539742383
+    },
+    "concat_12feat": 0.591537004871085,
+    "concat_16feat": 0.6060447118800785,
+    "retention_pct": 93.95446289892055
+  },
+  "chr1": {
+    "n_test": 13568,
+    "best_single": {
+      "name": "W_p_L11",
+      "auc": 0.5546164540399083
+    },
+    "unified_4scalar": {
+      "params": [
+        0.1,
+        0.0
+      ],
+      "auc": 0.5502936739267353
+    },
+    "concat_12feat": 0.5749606970056489,
+    "concat_16feat": 0.5876639252217812,
+    "retention_pct": 93.64088049458837
+  }
+}
